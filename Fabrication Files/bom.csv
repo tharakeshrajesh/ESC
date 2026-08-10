@@ -1,4 +1,4 @@
-Designator,Footprint,Quantity,Value,LCSC Part #
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
 "C1, C2",CAP_ZSU_G16_PAN,2,470µF,C403803
 C10,0805,1,≥10µF 25V,C602037
 "C11, C14, C15, C16, C17, C4",0402,6,100nF,C466234

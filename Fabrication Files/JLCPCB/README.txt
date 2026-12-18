@@ -9,6 +9,6 @@ The positions.csv is the pick and place file.
 The bom.csv file is the bill of materials file.
 and idk about everything else.
 
-If positions.csv does not work then use the other two csv files in this directory.
+If positions.csv does not work then use the other two position csv files in this directory.
 
 2 oz copper weight is recommended but it is fine to choose 1 oz if you're on a budget.

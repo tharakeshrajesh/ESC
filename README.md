@@ -40,7 +40,7 @@ This is a custom ESC made from scratch including a MOSFET half-bridge meant for 
 | LED                  | 2        | C19171390   |
 | Schottky diode       | 1        | C260396     |
 | SWD Headers 1x2      | 2        |             |
-| XT60 connector       | 1        | C98733      |
+| XT60 connector       | 1        | C98732      |
 | 68µH inductor        | 1        | C2041353    |
 | MOSFETs              | 6        | C152614     |
 | 1.8kΩ resistors      | 1        | C185354     |

@@ -1,0 +1,57 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+130.3053,-75.9,180.0,bottom,C1,,,CAP_ZSU_G16_PAN,470µF,smt
+156.385,-91.815,180.0,bottom,C10,,,C_0805_2012Metric,≥10µF 25V,smt
+136.800001,-79.220001,-90.0,top,C11,,,C_0402_1005Metric,100nF,smt
+145.975,-88.8,180.0,top,C12,,,C_0603_1608Metric,10nF,smt
+143.22,-88.8,0.0,top,C13,,,C_0402_1005Metric,1µF,smt
+147.78,-87.6,0.0,top,C14,,,C_0402_1005Metric,100nF,smt
+149.1,-80.22,-90.0,top,C15,,,C_0402_1005Metric,100nF,smt
+138.42,-77.7,180.0,top,C16,,,C_0402_1005Metric,100nF,smt
+141.0,-88.8,180.0,top,C17,,,C_0402_1005Metric,100nF,smt
+130.2,-88.5,180.0,bottom,C2,,,CAP_ZSU_G16_PAN,470µF,smt
+152.7,-80.7,0.0,top,C3,,,C_1206_3216Metric,220µF,smt
+131.2578,-87.9,180.0,top,C4,,,C_0402_1005Metric,100nF,smt
+154.8,-86.415,-90.0,bottom,C5,,,C_0402_1005Metric,47nF 25V,smt
+144.0,-79.2,180.0,bottom,C6,,,C_0402_1005Metric,1µF 6.3V,smt
+156.3,-87.6,180.0,bottom,C7,,,C_0402_1005Metric,1µF 25V,smt
+145.680039,-89.806139,0.0,bottom,C8,,,C_0402_1005Metric,100nF 6.3V,smt
+156.9,-89.4,0.0,bottom,C9,,,C_0402_1005Metric,100nF 25V,smt
+142.0875,-88.5,180.0,bottom,D1,,,LED_0603_1608Metric,LED,smt
+165.1,-63.9,180.0,top,D2,,,D_SMC,SK34,smt
+147.6,-91.8,180.0,top,D3,,,LED_0603_1608Metric,LED,smt
+143.1,-75.0,-90.0,top,J1,,,PinHeader_1x02_P2.54mm_Vertical,SWD Headers,tht
+127.5,-66.25,0.0,top,J2,,,AMASS_XT60PW-M_1x02_P7.20mm_Horizontal,XT60,tht
+164.325,-92.1,90.0,top,J3,,,PinHeader_1x02_P2.54mm_Vertical,SWD Power,tht
+165.35,-75.9,0.0,top,L1,,,L_Bourns_SRR1260,68µH,smt
+150.45,-80.7,0.0,bottom,Q1,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+150.45,-72.0,0.0,bottom,Q2,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+150.45,-63.3,0.0,bottom,Q3,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+163.65,-80.7,0.0,bottom,Q4,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+163.7,-72.0,0.0,bottom,Q5,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+163.65,-63.3,0.0,bottom,Q6,,,TO228P998X235-3N-2-V,IPD135N03L_G,smt
+152.58,-77.425,0.0,top,R1,,,R_0603_1608Metric,1.8kΩ,smt
+166.036771,-67.664865,180.0,bottom,R10,,,R_0402_1005Metric,4.7Ω,smt
+168.3,-76.390542,180.0,bottom,R11,,,R_0402_1005Metric,4.7Ω,smt
+159.21,-85.2,180.0,bottom,R12,,,R_0402_1005Metric,4.7Ω,smt
+132.075,-90.0,180.0,top,R13,,,R_0603_1608Metric,10kΩ,smt
+132.1,-91.8,180.0,top,R14,,,R_0603_1608Metric,10kΩ,smt
+132.05,-93.6,180.0,top,R15,,,R_0603_1608Metric,10kΩ,smt
+128.75,-93.6,180.0,top,R16,,,R_0603_1608Metric,3.3kΩ,smt
+128.75,-91.8,180.0,top,R17,,,R_0603_1608Metric,3.3kΩ,smt
+128.775,-90.0,180.0,top,R18,,,R_0603_1608Metric,3.3kΩ,smt
+151.5125,-83.1,180.0,top,R19,,,R_0805_2012Metric,0Ω,smt
+137.625,-70.8,180.0,top,R2,,,R_0603_1608Metric,10kΩ,smt
+156.8375,-80.7,0.0,top,R20,,,R_0805_2012Metric,0Ω,smt
+161.7125,-83.7,0.0,top,R21,,,R_0805_2012Metric,0Ω,smt
+155.805,-77.425,180.0,top,R3,,,R_0603_1608Metric,1kΩ,smt
+143.325,-92.7,180.0,bottom,R4,,,R_0603_1608Metric,100Ω,smt
+143.1,-91.8,0.0,top,R5,,,R_0603_1608Metric,100Ω,smt
+138.9,-90.075,-90.0,top,R6,,,R_0603_1608Metric,10kΩ,smt
+154.71,-83.1,180.0,top,R7,,,R_0402_1005Metric,4.7Ω,smt
+143.79,-73.2,0.0,bottom,R8,,,R_0402_1005Metric,4.7Ω,smt
+143.61,-65.7,0.0,bottom,R9,,,R_0402_1005Metric,4.7Ω,smt
+131.2578,-72.2057,0.0,top,SW1,,,SW_SPST_TL3305B,SW_SPST,smt
+131.2578,-84.3,0.0,top,SW2,,,SW_SPST_TL3305B,SW_SPST,smt
+150.9,-65.5757,0.0,top,U2,,,D2PAK-5_ONS,LM2596DSADJG,smt
+150.535,-89.05,180.0,bottom,U3,,WQFN-40,QFN50P600X600X80-41N415X415,DRV8323SRTAT,smt
+143.050001,-82.45,0.0,top,U8,,,LQFP48-7x7mm,STM32G431CBTx,smt
